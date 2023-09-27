@@ -31,9 +31,9 @@ Then you can run the development server:
 $ mkdocs serve
 ```
 
-And browse to the local web server, which defaults to `[localhost:8001](http://localhost:8001)`.
+And browse to the local web server, which defaults to [localhost:8001](http://localhost:8001).
 
-(Use the `[--dev-addr](https://www.mkdocs.org/user-guide/cli/)` option to change the port if desired.)
+(Use the [`--dev-addr`](https://www.mkdocs.org/user-guide/cli/) option to change the port if desired.)
 
 ### Diátaxis Framework
 
