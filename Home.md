@@ -1,3 +1,9 @@
+# SSVC Project Documentation
+
+This wiki contains documentation for SSVC project contributors.
+
+See also [CONTRIBUTING.md](https://github.com/CERTCC/SSVC/CONTRIBUTING.md) in the main repository.
+
 ## Definitional documents
 
 `/docs` contains the text documents that describe the decision process, the decision points, the possible decision
