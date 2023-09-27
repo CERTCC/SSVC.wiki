@@ -22,15 +22,18 @@ The documents are in markdown for easy editing.
 To build the documentation locally, you will need to install `mkdocs` and `mkdocs-material`:
 
 ```bash
-pip install -r requirements.txt
+$ pip install -r requirements.txt
 ```
 
 Then you can run the development server:
 
 ```bash
-mkdocs serve
+$ mkdocs serve
 ```
 
+And browse to the local web server, which defaults to `[localhost:8001](http://localhost:8001)`.
+
+(Use the `[--dev-addr](https://www.mkdocs.org/user-guide/cli/)` option to change the port if desired.)
 
 ### Diátaxis Framework
 
