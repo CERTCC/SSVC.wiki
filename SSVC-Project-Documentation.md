@@ -1,5 +1,3 @@
-# SSVC Project Documentation
-
 ## Definitional documents
 
 `/docs` contains the text documents that describe the decision process, the decision points, the possible decision
