@@ -8,3 +8,4 @@ The preview site can be found at:
 
 <https://certcc.github.io/SSVC-staging>
 
+**Note:** Although the staging *repository* is private, the staging *site* is public. 
