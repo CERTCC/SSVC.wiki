@@ -1,5 +1,3 @@
-# Modifying Decision Point Values
-
 - **Scenario:** You need to modify a decision point value.
 - **Tricky part:** We are versioning decision points, so any change to a value is a potential versioning event
 
