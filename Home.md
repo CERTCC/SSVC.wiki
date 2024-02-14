@@ -4,6 +4,48 @@ This wiki contains documentation for SSVC project contributors.
 
 See also [CONTRIBUTING.md](https://github.com/CERTCC/SSVC/CONTRIBUTING.md) in the main repository.
 
+## Where to contribute
+
+The repository this wiki accompanies contains
+- documentation that forms the basis of the [certcc.github.io/SSVC](https://certcc.github.io/SSVC) website
+- python modules that support implementers of SSVC as well as the production of that documentation
+- javascript that provides the SSVC calculator
+
+
+### Translation
+
+Right now we don't have any plans for translations, but if you have interest in that [let us know](https://github.com/CERTCC/SSVC/issues/123). 
+
+### Contributing to the documentation
+
+The English text lives in the `docs` [subfolder](https://github.com/CERTCC/SSVC/tree/main/docs). 
+We welcome any issues from anyone in the community, so we can discuss them and improve SSVC.
+If you have a suggestion, please [create an issue](https://github.com/CERTCC/SSVC/issues/new). 
+
+In general, please create an issue before making a pull request to submit a change, except in the case of fixing a small
+typo, etc.
+Please check that your suggestion does not overlap with existing [issues](https://github.com/CERTCC/SSVC/issues) 
+(including [closed ones](https://github.com/CERTCC/SSVC/issues?q=is%3Aissue+is%3Aclosed+))
+
+Please see the remainder of this wiki for style guides, etc. to help us keep any suggestions or commits consistently aligned with our style preferences.
+
+### Contributing code
+
+The tools for working with SSVC live in the `src` [subfolder](https://github.com/CERTCC/SSVC/tree/main/src). 
+
+We have limited tooling at the moment. The expectation is that these will mostly be flexible helper-type scripts and plug-ins.
+Therefore, interoperability is important. 
+Where the code implements or directly references some aspect of the English document, please make that linkage explicit.
+We use config files stored in `data` to prevent code in `src` from having fragile dependencies on the English doc. 
+We would like to minimize manual change management, but at the very least we need to document where changes in the
+document need to result in changes to code. 
+Information likely to change based on changes to the English should go in config files to be stored in the 
+`data` [subfolder](https://github.com/CERTCC/SSVC/tree/main/data).
+Code in the `src` folder should (as robustly as plausible) be reading that data in. 
+
+The process is similar to that for the doc, though the language is different. Please create issues before making pull requests.
+Pull requests on code should be clear about what they've changed and what you've done. Thanks in advance!
+
 ## Definitional documents
 
 `/docs` contains the text documents that describe the decision process, the decision points, the possible decision
