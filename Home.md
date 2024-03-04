@@ -77,7 +77,7 @@ And browse to the local web server, which defaults to [localhost:8001](http://lo
 
 (Use the [`--dev-addr`](https://www.mkdocs.org/user-guide/cli/) option to change the port if desired.)
 
-### Diátaxis Framework
+### Documentation Organization
 
 We are using the [Diátaxis Framework](https://diataxis.fr/) to organize our documentation into four main categories,
 oriented around the different ways that people might need to learn about and use SSVC.
